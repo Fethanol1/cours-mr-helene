@@ -1,0 +1,15 @@
+.Rouge{
+
+       color: red;
+}
+.Background{
+    color: white;
+    background-color: black;
+    border-radius: 15px;
+}
+.Cupcake{
+   background-image: url("CupCake.jpg");
+}
+.Border{
+    font-size: 15px;
+}
